@@ -905,12 +905,6 @@ orgs:
         default_branch: main
         description: A reverse HTTP Tunnel using QUIC protocol
         has_projects: true
-      remedy-controller:
-        allow_merge_commit: false
-        allow_rebase_merge: false
-        description: Remedy controller for automatic application of remedies for platform
-          issues
-        has_projects: true
       repo-tools:
         collaborators:
           RadaBDimitrova: maintain
@@ -1964,17 +1958,6 @@ orgs:
         privacy: closed
         repos:
           quic-reverse-http-tunnel: admin
-      remedy-controller-maintainers:
-        description: Maintainers of the Gardener remedy-controller
-        maintainers:
-        - AndreasBurger
-        - kon-angelo
-        - hebelsan
-        - matthias-horne
-        - wpross
-        privacy: closed
-        repos:
-          remedy-controller: admin
       rsyslog-relp-maintainers:
         description: ""
         maintainers:
