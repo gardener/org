@@ -1124,6 +1124,7 @@ orgs:
         maintainers:
         - marc1404
         - MartinWeindel
+        - vincinator
         privacy: closed
         repos:
           controller-manager-library: admin
