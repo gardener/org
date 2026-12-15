@@ -1035,6 +1035,7 @@ orgs:
         - marc1404
         - MartinWeindel
         - Vincinator
+        - Roncossek
         privacy: closed
         repos:
           cert-management: admin
@@ -1124,7 +1125,8 @@ orgs:
         maintainers:
         - marc1404
         - MartinWeindel
-        - vincinator
+        - Vincinator
+        - Roncossek
         privacy: closed
         repos:
           controller-manager-library: admin
@@ -1265,6 +1267,7 @@ orgs:
         - marc1404
         - MartinWeindel
         - Vincinator
+        - Roncossek
         privacy: closed
         repos:
           external-dns-management: admin
@@ -1526,6 +1529,7 @@ orgs:
         - MartinWeindel
         - timuthy
         - Vincinator
+        - Roncossek
         privacy: closed
         repos:
           gardener-extension-shoot-cert-service: admin
@@ -1536,6 +1540,7 @@ orgs:
         members:
         - MartinWeindel
         - Vincinator
+        - Roncossek
         privacy: closed
         repos:
           gardener-extension-shoot-dns-service: admin
