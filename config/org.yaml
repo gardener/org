@@ -726,14 +726,6 @@ orgs:
       hyperkube:
         has_projects: false
         has_wiki: false
-      ingress-default-backend:
-        collaborators:
-          AxiomSamarth: read
-          amshuman-kr: read
-          timebertt: write
-        description: Default ingress backend for Shoot clusters.
-        has_projects: false
-        has_wiki: false
       ingress-gce:
         description: Build container images for https://github.com/kubernetes/ingress-gce
         has_projects: true
@@ -1661,7 +1653,6 @@ orgs:
           gardener-extension-shoot-cert-service: write
           gardener-extension-shoot-dns-service: write
           gardener-extension-shoot-falco-service: write
-          ingress-default-backend: write
       gardener-triage:
         description: Gardener triage – Members have write access to repositories to edit issues that belong to others as well (e.g. umbrella issues).
         members:
