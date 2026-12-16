@@ -68,6 +68,18 @@ The tasks below are for third-party apps that are installed from outside the Gar
 The existing [organization owners](https://github.com/orgs/gardener/people?query=role%3Aowner) nominate a new owner or remove an owner by updating the assignment table in the following section through a pull request.
 The proposal is confirmed by [a member of Gardener's technical steering committee (TSC)](https://gardener.cloud/community/steering/#who-is-on-the-technical-steering-committee) by reviewing the pull request.
 
+## Staffing
+
+*Must:*
+* At least 3 owners in total
+* At least 1 member from the [TSC](https://gardener.cloud/community/steering/#who-is-on-the-technical-steering-committee)
+* Not more than 6 owners in total
+* All areas of responsibility covered by at least 1 owner
+* At least 1 (sub-)area assignment per owner
+
+*Should:*
+* Coverage in at least 2 significantly different timezones
+
 ## Assignment
 
 | Area of Responsibility                    | Owners                                                                                                              |
