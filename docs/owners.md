@@ -72,7 +72,7 @@ The proposal is confirmed by [a member of Gardener's technical steering committe
 
 | Area of Responsibility                    | Owners                                                                                                              |
 |-------------------------------------------|---------------------------------------------------------------------------------------------------------------------|
-| CI/CD                                     | [Michael5601](https://github.com/michael5601), [oliver-goetz](https://github.com/orgs/gardener/people/oliver-goetz) |
+| CI/CD                                     | [Michael5601](https://github.com/michael5601), [oliver-goetz](https://github.com/oliver-goetz) |
 | Repository Transfers                      | [marc1404](https://github.com/marc1404)                                                                             |
-| Interaction with the NeoNephos Foundation | [marc1404](https://github.com/marc1404), [oliver-goetz](https://github.com/orgs/gardener/people/oliver-goetz)       |
+| Interaction with the NeoNephos Foundation | [marc1404](https://github.com/marc1404), [oliver-goetz](https://github.com/oliver-goetz)       |
 | GitHub Apps                               | _TBD_                                                                                                               |
