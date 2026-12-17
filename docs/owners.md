@@ -6,9 +6,6 @@ This includes full control over all repositories of the organization.
 The Gardener project strives to have the least amount of organization owners possible.
 However, a minimum of 3 owners has to be kept while ensuring to provide decent support for the areas of responsibility.
 
-In a few cases, the owning enterprise of a GitHub organization may govern configuration that organization owners cannot control.
-The [Gardener](https://github.com/gardener) organization is governed by the [NeoNephos Foundation](https://github.com/neonephos) enterprise.
-
 ## Responsibilities
 
 There are different areas of responsibilities that organization owners have to take care of.
