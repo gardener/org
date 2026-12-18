@@ -70,7 +70,7 @@ The proposal is confirmed by [a member of Gardener's technical steering committe
 *Must:*
 * At least 3 owners in total
 * At least 1 member from the [TSC](https://gardener.cloud/community/steering/#who-is-on-the-technical-steering-committee)
-* Not more than 6 owners in total
+* Not more than 5 owners in total
 * All areas of responsibility covered by at least 1 owner
 * At least 1 (sub-)area assignment per owner
 
