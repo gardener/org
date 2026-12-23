@@ -443,6 +443,20 @@ orgs:
         has_projects: false
         has_wiki: false
         homepage: https://gardener.cloud
+      gardener-extension-observability-config:
+        allow_merge_commit: false
+        allow_rebase_merge: false
+        collaborators:
+          hammadzf: maintain
+          jamand: maintain
+          maboehm: maintain
+          robinschneider: maintain
+          timebertt: admin
+        default_branch: main
+        delete_branch_on_merge: true
+        description: Extension for operators to configure processing and exporting of observability signals collected by Gardener.
+        has_projects: false
+        has_wiki: false
       gardener-extension-os-coreos:
         allow_rebase_merge: false
         collaborators:
